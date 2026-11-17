@@ -112,4 +112,10 @@ router.post(/ppc-yes/, function (req, res) {
   }
 })
 
+router.post(/payment-declined/, function (req, res) {
+    res.redirect('/updated-full-journey/v8/gov-pay-12-months')
+  
+})
+
+
 module.exports = router;
