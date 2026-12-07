@@ -4,3 +4,11 @@ $nhsuk-assets-path: "/nhsuk-frontend/assets/";
 @import "nhsuk-frontend/dist/nhsuk";
 
 // Add your custom CSS/Sass styles below.
+
+.done-tick {
+  background-image: url('/assets/images/done-tick.png');
+  background-size: 30px;
+  background-repeat: no-repeat;
+  background-position: 0 px;
+  padding-left: 50px;
+ }
